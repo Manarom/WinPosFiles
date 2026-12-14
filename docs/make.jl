@@ -1,4 +1,5 @@
 using WinPosFiles
+using HDF5
 using Documenter
 
 DocMeta.setdocmeta!(WinPosFiles, :DocTestSetup, :(using WinPosFiles); recursive=true)
